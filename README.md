@@ -31,6 +31,8 @@ The analysis includes information such as:
 
 **Analysis Dataset:** `vendor_sales_summary.csv`
 
+**Note:** The original raw datasets and generated SQLite database are excluded from this repository due to their large file sizes. The database can be recreated locally using the provided Python ingestion script. Sample data may be included for demonstration and exploration.**Note:** The original raw datasets and generated SQLite database are excluded from this repository due to their large file sizes. The database can be recreated locally using the provided Python ingestion script. Sample data may be included for demonstration and exploration.
+
 ## 🛠️ Tools & Technologies
 
 | Technology | Purpose |
